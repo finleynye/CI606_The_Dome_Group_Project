@@ -72,3 +72,7 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+CI606_Group_Project/Saved/
+CI606_Group_Project/Intermediate/
+CI606_Group_Project/DerivedDataCache/
